@@ -1,0 +1,21 @@
+
+# Android Studio
+**/.gradle/
+**/.kotlin/
+**/build/
+**/.idea/
+**/local.properties
+**/.externalNativeBuild/
+**/.cxx/
+
+# PlatformIO
+**/.pio/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private credentials
+.env
+secrets.h
