@@ -103,7 +103,6 @@ KAR-Manual-Controller/
 - Check all motor driver and servo connections.
 - Test the vehicle with its wheels lifted before driving.
 - Keep the vehicle clear of people and obstacles during testing.
-- Never publish Wi-Fi passwords, API keys or private credentials.
 
 ## Project Status
 
